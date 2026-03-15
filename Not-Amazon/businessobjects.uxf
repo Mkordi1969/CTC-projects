@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="14.3.0">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>470</x>
+      <y>10</y>
+      <w>110</w>
+      <h>40</h>
+    </coordinates>
+    <panel_attributes>lw=2
+bookstore 
+business objects</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>10</x>
+      <y>90</y>
+      <w>310</w>
+      <h>450</h>
+    </coordinates>
+    <panel_attributes>Customer
+--
+user_id:string        first_name:string
+password:string    last_name:string
+id:integer              address:string
+email:string
+--
+Customer()
+Customer(string userid, string password,
+     int id, string fname, string lname, 
+     string address, string email)
+selectDB(string userid)
+updateAddressDB(string userid, string address)
+updateEmailDB(string userid, string email)
+getUserId()
+setUserId(string userid)
+getPassword()
+setPassword(string userid)
+getFName()
+setFName(string fname)
+getLName()
+setLName(string lname)
+getId()
+setId(int id)
+getAddress()
+setAddress(string address)
+getEmail()
+setEmail(string email)
+display()</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>330</x>
+      <y>90</y>
+      <w>220</w>
+      <h>340</h>
+    </coordinates>
+    <panel_attributes>Book
+--
+id:integer     isbn:string
+title:string   description:string
+author:string
+--
+Book()
+Book(int id, string title, 
+     string author, string isbn, string 
+     desc)
+selectDB(id)
+getId()
+setId(int id)
+getTitle()
+setTitle(string title)
+getAuthor()
+setAuthor(string author)
+getISBN()
+setISBN(string isbn)
+getDescription()
+setDescription(string desc)
+display()</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>560</x>
+      <y>90</y>
+      <w>100</w>
+      <h>30</h>
+    </coordinates>
+    <panel_attributes>Employee
+--</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>730</x>
+      <y>90</y>
+      <w>100</w>
+      <h>30</h>
+    </coordinates>
+    <panel_attributes>Order
+--</panel_attributes>
+    <additional_attributes/>
+  </element>
+</diagram>

@@ -1,0 +1,39 @@
+<html>
+    <head>
+        <title>LOGIN</title>
+        <!-- Include CSS File Here -->
+        <link rel="stylesheet" href="style.css" type="text/css" />
+
+        <!-- Include JS File Here -->
+        <script src="login.js"></script>
+    </head>
+    <body>
+        <div class="topnav">
+            <a class="active" href="#home">Home</a>
+            <a href="aboutUs.jsp">About Us</a>
+            <a href="contactUs.jsp">Contact Us</a>
+            <div class="search-container">
+                <form action="/action_page.php">
+                    <input type="text" placeholder="Search.." name="search" />
+                    <button type="submit"><i class="fa fa-search"></i></button>
+                </form>
+            </div>
+        </div>
+        <div style="padding-left: 16px;">
+            <div class="container">
+                <div class="main">
+                    <h2>WELCOME TO NOT AMAZON STORE</h2>
+                    <form id="form_id" method="post" name="myform" onsubmit="validate(event)">
+                        <label>User Name :</label>
+                        <input type="text" name="username" id="username" />
+                        <label>Password :</label>
+                        <input type="password" name="password" id="password" />
+                        <input type="submit" value="Login" id="submit" />
+                    </form>
+                    <!--<span><b class="note">Note : </b>For this demo use following username and password. <br/><b class="valid">User Name : Marshall<br/>Password : Kordi</b></span>
+-->
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
